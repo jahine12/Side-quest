@@ -1,5 +1,3 @@
-# A little world for Nabila ♡
-
 ## Run locally
 Open `index.html` in a modern browser. Keep the `assets` folder beside it.
 
